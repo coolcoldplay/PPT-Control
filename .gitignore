@@ -1,0 +1,14 @@
+.DS_Store
+tmp/
+node_modules/
+dist/
+*.log
+.env
+.env.local
+# Earlier unmodified trial package, preserved outside the project history.
+outputs/2026-12-13_离线试用/
+outputs/手机看备注-试用包.zip
+# Developer-provided HTTPS keys remain outside of source control.
+*.key
+*.pem
+*.p12

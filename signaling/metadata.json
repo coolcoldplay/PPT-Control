@@ -1,0 +1,9 @@
+{
+  "main_module": "worker.mjs",
+  "compatibility_date": "2025-10-01",
+  "bindings": [
+    { "name": "ROOM", "type": "durable_object_namespace", "class_name": "PairRoom" },
+    { "name": "LIMIT", "type": "ratelimit", "namespace_id": "57395139", "simple": { "limit": 30, "period": 60 } }
+  ],
+  "migrations": { "new_tag": "v1", "new_sqlite_classes": ["PairRoom"] }
+}
